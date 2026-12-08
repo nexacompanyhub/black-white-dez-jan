@@ -3,8 +3,9 @@
   "id": "0612_R1",
   "cod": "R1",
   "mes": "dez",
-  "data": "2026-12-06",
-  "dia": "domingo, 06/12",
+  "data": "2026-12-09",
+  "dia": "quarta, 09/12",
+  "ajustado": true,
   "tipo": "Reels",
   "titulo": "Projeto Verão começa hoje",
   "pilar": "Manifesto",
@@ -13,13 +14,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/0612_R1_01.jpg"
+    "src": "m/0612_R1_01.jpg?v=r2"
    }
   ],
   "copy": "Projeto verão, versão Black White: menos promessa, mais rotina. ☀️\n\nA transformação em que a gente acredita não acontece em um mês. Ela acontece todo dia, nos pequenos hábitos que você repete: água logo cedo, um pouco de movimento, dormir melhor e a sua Black White pela manhã.\n\nComenta “EU VOU” se você está dentro do projeto com a gente.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Verao2027",
-  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Acervo + texto na tela (sem diária) · narração da Letícia gravada no celular.",
-  "feed": "m/0612_R1_01.jpg",
+  "obs": "Seu pedido: “trocar a foto” → Feito: Trocamos pela foto nova que você mandou. Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Acervo + texto na tela (sem diária) · narração da Letícia gravada no celular.",
+  "feed": "m/0612_R1_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Todo ano a gente promete um projeto verão. Esse ano, o projeto é outro.”",
    "texto": "Manifesto que abre a campanha. Montagem do acervo (manhã, copo d’água, tênis, sol, pote de tampa rosa) no ritmo da narração. Texto grande na tela a cada frase. Fecha no pote com “Projeto Verão · começa na rotina”.",
@@ -40,8 +41,9 @@
   "id": "0712_C1",
   "cod": "C1",
   "mes": "dez",
-  "data": "2026-12-07",
-  "dia": "segunda, 07/12",
+  "data": "2026-12-10",
+  "dia": "quinta, 10/12",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "As 4 regras do Projeto Verão",
   "pilar": "Rotina",
@@ -50,34 +52,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/0712_C1_motion.mp4",
-    "poster": "m/0712_C1_01.jpg"
+    "src": "m/0712_C1_motion.mp4?v=r2",
+    "poster": "m/0712_C1_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0712_C1_02.jpg"
+    "src": "m/0712_C1_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0712_C1_03.jpg"
+    "src": "m/0712_C1_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0712_C1_04.jpg"
+    "src": "m/0712_C1_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0712_C1_05.jpg"
+    "src": "m/0712_C1_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0712_C1_06.jpg"
+    "src": "m/0712_C1_06.jpg?v=r2"
    }
   ],
   "copy": "Antes de começar, combinado é combinado. 🤝\n\nO Projeto Verão da Black White tem só 4 regras, e nenhuma delas é sobre perfeição. Arrasta pro lado, salva e manda pra amiga que vai fazer o projeto com você.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/0712_C1_01.jpg",
+  "obs": "Seu pedido: “Só aumentar as letras para não ficar tão vazia as páginas!” → Feito: Letras maiores em todas as lâminas internas. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/0712_C1_01.jpg?v=r2",
   "laminas": [
    {
     "t": "Regra 1",
@@ -105,8 +107,9 @@
   "id": "0812_E1",
   "cod": "E1",
   "mes": "dez",
-  "data": "2026-12-08",
-  "dia": "terça, 08/12",
+  "data": "2026-12-11",
+  "dia": "sexta, 11/12",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Não é sobre o verão. É sobre você.",
   "pilar": "Conceito",
@@ -115,21 +118,22 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/0812_E1_motion.mp4",
-    "poster": "m/0812_E1_01.jpg"
+    "src": "m/0812_E1_motion.mp4?v=r2",
+    "poster": "m/0812_E1_01.jpg?v=r2"
    }
   ],
   "copy": "O projeto nunca foi sobre a estação. É sobre você se sentir bem na sua rotina, em dezembro, em janeiro e no resto do ano. 💗\n\nGaranta a sua Black White pelo link da bio.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado",
   "obs": "Post em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a miniatura no feed fica igual.",
-  "feed": "m/0812_E1_01.jpg"
+  "feed": "m/0812_E1_01.jpg?v=r2"
  },
  {
   "id": "0912_R2",
   "cod": "R2",
   "mes": "dez",
-  "data": "2026-12-09",
-  "dia": "quarta, 09/12",
+  "data": "2026-12-12",
+  "dia": "sábado, 12/12",
+  "ajustado": true,
   "tipo": "Reels",
   "titulo": "Você está usando do jeito certo?",
   "pilar": "Educação de produto",
@@ -138,13 +142,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/0912_R2_01.jpg"
+    "src": "m/0912_R2_01.jpg?v=r2"
    }
   ],
   "copy": "Simples assim, mas faz toda a diferença fazer do jeito certo: 1 cápsula pela manhã, com um copo d’água, conforme o rótulo. ✨\n\nSalva para não esquecer e manda pra quem acabou de começar.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #ModoDeUso",
-  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Acervo + texto na tela (sem diária) · closes de produto do acervo (ou gravados pelo Lucas na diária e usados em versão futura).",
-  "feed": "m/0912_R2_01.jpg",
+  "obs": "Seu pedido: “Colocar a cápsula vinho e branca! Resto” → Feito: Cápsula vinho e branca na capa. Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Acervo + texto na tela (sem diária) · closes de produto do acervo (ou gravados pelo Lucas na diária e usados em versão futura).",
+  "feed": "m/0912_R2_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Você está usando a sua Black White do jeito certo?”",
    "texto": "Vídeo sem fala, texto grande na tela, ritmo rápido. Cada passo do modo de uso em um plano de produto. Fecha com o pote e o link.",
@@ -165,8 +169,9 @@
   "id": "1012_C2",
   "cod": "C2",
   "mes": "dez",
-  "data": "2026-12-10",
-  "dia": "quinta, 10/12",
+  "data": "2026-12-13",
+  "dia": "domingo, 13/12",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Black White: o guia rápido",
   "pilar": "Educação de produto",
@@ -175,34 +180,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/1012_C2_motion.mp4",
-    "poster": "m/1012_C2_01.jpg"
+    "src": "m/1012_C2_motion.mp4?v=r2",
+    "poster": "m/1012_C2_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1012_C2_02.jpg"
+    "src": "m/1012_C2_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1012_C2_03.jpg"
+    "src": "m/1012_C2_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1012_C2_04.jpg"
+    "src": "m/1012_C2_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1012_C2_05.jpg"
+    "src": "m/1012_C2_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1012_C2_06.jpg"
+    "src": "m/1012_C2_06.jpg?v=r2"
    }
   ],
   "copy": "Chegou agora ou quer tirar aquela dúvida? Esse é o guia rápido da Black White: o que é, como usar e onde comprar a original. 💗\n\nSalva e compartilha com quem vai começar o Projeto Verão com você.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #GuiaDeUso",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. Tem um dado entre [colchetes] para a Black White confirmar antes de postar.",
-  "feed": "m/1012_C2_01.jpg",
+  "obs": "Seu pedido: “Cápsulas vinho e branca,e não deixa as palavras tão pequenas na página” → Feito: Cápsulas vinho e branca na capa e no motion, e letras maiores nas lâminas. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. Tem um dado entre [colchetes] para a Black White confirmar antes de postar.",
+  "feed": "m/1012_C2_01.jpg?v=r2",
   "laminas": [
    {
     "t": "O que é",
@@ -218,7 +223,7 @@
    },
    {
     "t": "Original",
-    "x": "Branca, com tampa rosa. Só nos canais oficiais da Black White."
+    "x": "A tampa rosa que você reconhece de longe. Só nos canais oficiais da Black White."
    },
    {
     "t": "Onde comprar",
@@ -230,8 +235,9 @@
   "id": "1112_E2",
   "cod": "E2",
   "mes": "dez",
-  "data": "2026-12-11",
-  "dia": "sexta, 11/12",
+  "data": "2026-12-14",
+  "dia": "segunda, 14/12",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "A manhã é o seu projeto verão",
   "pilar": "Rotina",
@@ -240,20 +246,21 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1112_E2_01.jpg"
+    "src": "m/1112_E2_01.jpg?v=r2"
    }
   ],
   "copy": "Antes do celular, um copo d’água. Antes da correria, um minuto pra você. 🌞\n\nO Projeto Verão começa nas primeiras horas do dia. Como é a sua manhã hoje?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #RotinaDaManha",
   "obs": "Post estático 4:5.",
-  "feed": "m/1112_E2_01.jpg"
+  "feed": "m/1112_E2_01.jpg?v=r2"
  },
  {
   "id": "1312_R3",
   "cod": "R3",
   "mes": "dez",
-  "data": "2026-12-13",
-  "dia": "domingo, 13/12",
+  "data": "2026-12-15",
+  "dia": "terça, 15/12",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Minha manhã em 60 segundos",
   "pilar": "Rotina",
@@ -262,13 +269,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1312_R3_01.jpg"
+    "src": "m/1312_R3_01.jpg?v=r2"
    }
   ],
   "copy": "60 segundos da minha manhã, do jeitinho que ela é. ☀️ Água, Black White, alongar e café.\n\nNão é perfeita, é repetível. E qual é o primeiro passo da sua manhã?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #RotinaDaManha",
-  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais).",
-  "feed": "m/1312_R3_01.jpg",
+  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais).",
+  "feed": "m/1312_R3_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Essa é a primeira hora do meu dia, sem filtro.”",
    "texto": "POV da rotina real da Letícia, planos curtos de 2 a 3 s: acorda, abre a cortina, água, cápsula, alongamento, café. Narração em off curta. Ritmo calmo, nada de perfeição.",
@@ -282,15 +289,16 @@
    "tp_label": "NARRAÇÃO EM OFF",
    "tp": "Essa é a primeira hora do meu dia, sem filtro. Antes do celular, um copo de água. Depois, a minha Black White, uma cápsula, como está no rótulo. Cinco minutos de alongamento, nem que seja na beira da cama. E aí sim, o café. Não é uma rotina perfeita. É uma rotina que eu consigo repetir. E é isso que faz o projeto funcionar.",
    "como": "Diária 1. Casa ou locação clara, luz da manhã. Planos curtos com celular no estabilizador + narração gravada no mesmo dia. Edição expressa até 12/12.",
-   "captacao": "Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais)"
+   "captacao": "Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais)"
   }
  },
  {
   "id": "1412_C3",
   "cod": "C3",
   "mes": "dez",
-  "data": "2026-12-14",
-  "dia": "segunda, 14/12",
+  "data": "2026-12-16",
+  "dia": "quarta, 16/12",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "5 hábitos que constroem o seu verão",
   "pilar": "Rotina",
@@ -299,34 +307,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/1412_C3_motion.mp4",
-    "poster": "m/1412_C3_01.jpg"
+    "src": "m/1412_C3_motion.mp4?v=r2",
+    "poster": "m/1412_C3_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1412_C3_02.jpg"
+    "src": "m/1412_C3_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1412_C3_03.jpg"
+    "src": "m/1412_C3_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1412_C3_04.jpg"
+    "src": "m/1412_C3_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1412_C3_05.jpg"
+    "src": "m/1412_C3_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1412_C3_06.jpg"
+    "src": "m/1412_C3_06.jpg?v=r2"
    }
   ],
   "copy": "Nada de fórmula mágica: verão bom se constrói com hábito simples, repetido. 🌴\n\nQual desses você já faz e qual vai começar essa semana? Conta aqui.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Habitos",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/1412_C3_01.jpg",
+  "obs": "Seu pedido: “Esse eu amei a cor do fundo! Só aumenta as letras para não ficar tanto vazio as” → Feito: Letras maiores em todas as lâminas internas. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/1412_C3_01.jpg?v=r2",
   "laminas": [
    {
     "t": "1 · Água ao acordar",
@@ -354,30 +362,32 @@
   "id": "1512_E3",
   "cod": "E3",
   "mes": "dez",
-  "data": "2026-12-15",
-  "dia": "terça, 15/12",
+  "data": "2026-12-17",
+  "dia": "quinta, 17/12",
+  "ajustado": true,
   "tipo": "Estático",
-  "titulo": "Branca. Tampa rosa. Original.",
+  "titulo": "Tampa rosa.",
   "pilar": "Compra segura",
   "fixado": false,
   "motion": false,
   "midia": [
    {
     "t": "i",
-    "src": "m/1512_E3_01.jpg"
+    "src": "m/1512_E3_01.jpg?v=r2"
    }
   ],
-  "copy": "Você reconhece de longe. 💗 Branca, com tampa rosa, há quase 16 anos.\n\nCompre sempre pelos canais oficiais da Black White: link na bio. Na dúvida, chama a gente antes de comprar.",
+  "copy": "Você reconhece de longe. 💗 A tampa rosa está com a gente há quase 16 anos.\n\nCompre sempre pelos canais oficiais da Black White: link na bio. Na dúvida, chama a gente antes de comprar.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Original",
-  "obs": "Post estático 4:5.",
-  "feed": "m/1512_E3_01.jpg"
+  "obs": "Seu pedido: “Vamos deixa só a tampa rosa! Porque to com algumas ideias pro ano que vem !!!” → Feito: A arte agora diz só “Tampa rosa.”, e a legenda foi ajustada junto. Post estático 4:5.",
+  "feed": "m/1512_E3_01.jpg?v=r2"
  },
  {
   "id": "1612_R4",
   "cod": "R4",
   "mes": "dez",
-  "data": "2026-12-16",
-  "dia": "quarta, 16/12",
+  "data": "2026-12-18",
+  "dia": "sexta, 18/12",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Quase 16 anos de tampa rosa",
   "pilar": "História & bastidores",
@@ -386,13 +396,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1612_R4_01.jpg"
+    "src": "m/1612_R4_01.jpg?v=r2"
    }
   ],
   "copy": "Quase 16 anos depois, o cuidado é o mesmo. 💗 Um pouquinho dos nossos bastidores e do que nunca muda por aqui.\n\nHá quanto tempo a Black White faz parte da sua rotina? Conta pra gente.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Bastidores",
-  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais) · gravar no local de estoque/envio.",
-  "feed": "m/1612_R4_01.jpg",
+  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais) · gravar no local de estoque/envio.",
+  "feed": "m/1612_R4_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Quase 16 anos depois, tem uma coisa que nunca mudou aqui.”",
    "texto": "Ângulo novo (a “História Letícia” saiu em 30/11): bastidores e evolução da marca. Letícia anda pelo estoque/envio narrando o que mudou em 16 anos e o que nunca muda (o cuidado, a tampa rosa). Mãos, caixas e potes, sem dados de clientes à mostra.",
@@ -405,15 +415,16 @@
    "tp_label": "TELEPROMPTER · LETÍCIA",
    "tp": "Quase 16 anos depois, tem uma coisa que nunca mudou aqui. Mudou o estoque, mudou o jeito de vender, mudou a forma de falar com vocês. Mas cada pote ainda sai daqui conferido, embalado com cuidado e com a mesma tampa rosa que vocês reconhecem de longe. Obrigada por fazer parte dessa história. E o próximo capítulo, a gente escreve juntas.",
    "como": "Diária 1, no local de envio. Esconder etiquetas com nome e endereço. Plano aberto andando + closes de mãos.",
-   "captacao": "Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais) · gravar no local de estoque/envio"
+   "captacao": "Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais) · gravar no local de estoque/envio"
   }
  },
  {
   "id": "1712_C4",
   "cod": "C4",
   "mes": "dez",
-  "data": "2026-12-17",
-  "dia": "quinta, 17/12",
+  "data": "2026-12-19",
+  "dia": "sábado, 19/12",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Festas sem culpa: 5 combinados",
   "pilar": "Rotina nas festas",
@@ -422,34 +433,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/1712_C4_motion.mp4",
-    "poster": "m/1712_C4_01.jpg"
+    "src": "m/1712_C4_motion.mp4?v=r2",
+    "poster": "m/1712_C4_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1712_C4_02.jpg"
+    "src": "m/1712_C4_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1712_C4_03.jpg"
+    "src": "m/1712_C4_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1712_C4_04.jpg"
+    "src": "m/1712_C4_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1712_C4_05.jpg"
+    "src": "m/1712_C4_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1712_C4_06.jpg"
+    "src": "m/1712_C4_06.jpg?v=r2"
    }
   ],
   "copy": "Dezembro é pra aproveitar, e dá pra aproveitar sem largar tudo o que você construiu. 🥂\n\nSalva esses 5 combinados pra temporada de confraternização.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #FimDeAno",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/1712_C4_01.jpg",
+  "obs": "Seu pedido: “Muito tosa! Vamos trabalhar com aquele fundo neutro do outro carrossel que amei ! Restante tá perfeito” → Feito: Lâminas internas no fundo neutro, igual ao carrossel de 22/12, com letras maiores. A capa continua a mesma. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/1712_C4_01.jpg?v=r2",
   "laminas": [
    {
     "t": "1",
@@ -477,8 +488,9 @@
   "id": "1812_E4",
   "cod": "E4",
   "mes": "dez",
-  "data": "2026-12-18",
-  "dia": "sexta, 18/12",
+  "data": "2026-12-20",
+  "dia": "domingo, 20/12",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "O projeto não tira férias",
   "pilar": "Férias",
@@ -487,20 +499,21 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1812_E4_01.jpg"
+    "src": "m/1812_E4_01.jpg?v=r2"
    }
   ],
   "copy": "Mala pronta? Confere se o seu projeto foi junto. 🧳☀️\n\nFérias são pra descansar, não pra abandonar a rotina que você construiu. Sua Black White cabe na necessaire.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Ferias",
   "obs": "Post estático 4:5.",
-  "feed": "m/1812_E4_01.jpg"
+  "feed": "m/1812_E4_01.jpg?v=r2"
  },
  {
   "id": "2012_R5",
   "cod": "R5",
   "mes": "dez",
-  "data": "2026-12-20",
-  "dia": "domingo, 20/12",
+  "data": "2026-12-21",
+  "dia": "segunda, 21/12",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "O que vai na minha mala de férias",
   "pilar": "Férias",
@@ -509,13 +522,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2012_R5_01.jpg"
+    "src": "m/2012_R5_01.jpg?v=r2"
    }
   ],
   "copy": "3 itens que viajam comigo sempre: garrafinha, tênis e a minha Black White. 🧳\n\nE na sua mala, o que não pode faltar? Conta aqui.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Ferias #Verao2027",
-  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais).",
-  "feed": "m/2012_R5_01.jpg",
+  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais).",
+  "feed": "m/2012_R5_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Três coisas que não ficam fora da minha mala de férias.”",
    "texto": "Letícia arrumando a mala, entrando e saindo de quadro a cada item. Corte no ritmo, texto na tela com o nome de cada item. Tom leve.",
@@ -528,15 +541,16 @@
    "tp_label": "TELEPROMPTER · LETÍCIA",
    "tp": "Três coisas que não ficam fora da minha mala de férias. Primeiro: garrafinha. Calor e viagem pedem água o dia todo. Segundo: tênis. Uma caminhada na praia já conta como movimento. E terceiro: a minha Black White, na necessaire, pra não quebrar a rotina da manhã. Férias são pra descansar, não pra abandonar o que você construiu.",
    "como": "Diária 1. Quarto claro, mala aberta na cama. Câmera fixa, Letícia entra e sai de quadro.",
-   "captacao": "Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais)"
+   "captacao": "Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais)"
   }
  },
  {
   "id": "2112_C5",
   "cod": "C5",
   "mes": "dez",
-  "data": "2026-12-21",
-  "dia": "segunda, 21/12",
+  "data": "2026-12-22",
+  "dia": "terça, 22/12",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Checklist da mala do Projeto Verão",
   "pilar": "Férias",
@@ -545,34 +559,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/2112_C5_motion.mp4",
-    "poster": "m/2112_C5_01.jpg"
+    "src": "m/2112_C5_motion.mp4?v=r2",
+    "poster": "m/2112_C5_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2112_C5_02.jpg"
+    "src": "m/2112_C5_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2112_C5_03.jpg"
+    "src": "m/2112_C5_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2112_C5_04.jpg"
+    "src": "m/2112_C5_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2112_C5_05.jpg"
+    "src": "m/2112_C5_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2112_C5_06.jpg"
+    "src": "m/2112_C5_06.jpg?v=r2"
    }
   ],
   "copy": "Salva esse checklist antes de fechar a mala. ✅\n\nO Projeto Verão vai junto pra praia, pra casa da família e pra onde você for.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Ferias",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/2112_C5_01.jpg",
+  "obs": "Seu pedido: “Amei!!! Só aumentar as letras!!! Mas amei esse fundo neutro 🥰” → Feito: Letras maiores em todas as lâminas internas. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/2112_C5_01.jpg?v=r2",
   "laminas": [
    {
     "t": "Garrafinha",
@@ -597,34 +611,12 @@
   ]
  },
  {
-  "id": "2212_E5",
-  "cod": "E5",
-  "mes": "dez",
-  "data": "2026-12-22",
-  "dia": "terça, 22/12",
-  "tipo": "Estático",
-  "titulo": "Um brinde à constância",
-  "pilar": "Conceito",
-  "fixado": false,
-  "motion": true,
-  "midia": [
-   {
-    "t": "v",
-    "src": "m/2212_E5_motion.mp4",
-    "poster": "m/2212_E5_01.jpg"
-   }
-  ],
-  "copy": "Em dezembro tem muito brinde. Esse aqui é pra você, que não largou a rotina no meio do caminho. 🥂💗",
-  "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #FimDeAno",
-  "obs": "Post em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a miniatura no feed fica igual.",
-  "feed": "m/2212_E5_01.jpg"
- },
- {
   "id": "2312_R6",
   "cod": "R6",
   "mes": "dez",
   "data": "2026-12-23",
   "dia": "quarta, 23/12",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Novelinha ep. 1 · A Bia e a ceia",
   "pilar": "Novelinhas & testes",
@@ -633,13 +625,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2312_R6_01.jpg"
+    "src": "m/2312_R6_01.jpg?v=r2"
    }
   ],
   "copy": "A Bia tinha um plano “infalível” pro dia da ceia. A amiga tinha outro. 😂 Episódio 1 da nossa novelinha. História encenada.\n\nMarca a amiga que precisa ver isso antes do dia 24.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Novelinha",
-  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais) · Letícia + 1 convidada.",
-  "feed": "m/2312_R6_01.jpg",
+  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais) · Letícia + 1 convidada.",
+  "feed": "m/2312_R6_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Amanhã eu não como nada o dia inteiro pra compensar a ceia.”",
    "texto": "História encenada e leve. A Bia anuncia que vai passar o dia sem comer “pra compensar” a ceia; a amiga desmonta o plano com bom humor e propõe o básico: café da manhã, água, a rotina de sempre e aproveitar a ceia sem culpa. Aviso na tela: história encenada.",
@@ -652,7 +644,7 @@
    "tp_label": "FALAS DOS PERSONAGENS",
    "tp": "<b>Bia:</b> Amanhã eu não como nada o dia inteiro pra compensar a ceia. <b>Amiga:</b> E chega lá com fome de três dias? <b>Bia:</b> ...É o plano. <b>Amiga</b> (rasgando o papel): Novo plano: café da manhã, água, sua cápsula de sempre e ceia sem culpa. <b>Bia:</b> Só isso? <b>Amiga:</b> Só isso. Rotina não tira férias. <b>Na tela:</b> História encenada · Black White",
    "como": "Diária 1. Cozinha clara. Letícia + convidada (as mesmas atrizes nos próximos episódios). 2 takes por cena.",
-   "captacao": "Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais) · Letícia + 1 convidada"
+   "captacao": "Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais) · Letícia + 1 convidada"
   }
  },
  {
@@ -661,6 +653,7 @@
   "mes": "dez",
   "data": "2026-12-24",
   "dia": "quinta, 24/12",
+  "ajustado": false,
   "tipo": "Carrossel",
   "titulo": "Uma carta da Black White",
   "pilar": "Marca",
@@ -669,30 +662,30 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/2412_C6_motion.mp4",
-    "poster": "m/2412_C6_01.jpg"
+    "src": "m/2412_C6_motion.mp4?v=r2",
+    "poster": "m/2412_C6_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2412_C6_02.jpg"
+    "src": "m/2412_C6_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2412_C6_03.jpg"
+    "src": "m/2412_C6_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2412_C6_04.jpg"
+    "src": "m/2412_C6_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2412_C6_05.jpg"
+    "src": "m/2412_C6_05.jpg?v=r2"
    }
   ],
   "copy": "Antes da virada, uma cartinha pra você. 💌 Obrigada por estar com a gente em 2026.\n\nBoas festas, de coração, da equipe Black White.",
   "hashtags": "#BlackWhite #BoasFestas",
-  "obs": "5 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/2412_C6_01.jpg",
+  "obs": "Você marcou Ajustar, mas o pedido ficou sem texto. Escreve aqui embaixo o que quer mudar que a gente ajusta. 5 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/2412_C6_01.jpg?v=r2",
   "laminas": [
    {
     "t": "2026 em uma frase",
@@ -718,6 +711,7 @@
   "mes": "dez",
   "data": "2026-12-25",
   "dia": "sexta, 25/12",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Feliz Natal",
   "pilar": "Data sazonal (único post de Natal)",
@@ -726,13 +720,37 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2512_E6_01.jpg"
+    "src": "m/2512_E6_01.jpg?v=r2"
    }
   ],
   "copy": "Feliz Natal! 🎄💗 Que hoje seja de mesa cheia, gente querida e leveza.\n\nCom carinho, Black White.",
   "hashtags": "#BlackWhite #FelizNatal",
   "obs": "Post estático 4:5.",
-  "feed": "m/2512_E6_01.jpg"
+  "feed": "m/2512_E6_01.jpg?v=r2"
+ },
+ {
+  "id": "2212_E5",
+  "cod": "E5",
+  "mes": "dez",
+  "data": "2026-12-26",
+  "dia": "sábado, 26/12",
+  "ajustado": false,
+  "tipo": "Estático",
+  "titulo": "Um brinde à constância",
+  "pilar": "Conceito",
+  "fixado": false,
+  "motion": true,
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/2212_E5_motion.mp4?v=r2",
+    "poster": "m/2212_E5_01.jpg?v=r2"
+   }
+  ],
+  "copy": "Em dezembro tem muito brinde. Esse aqui é pra você, que não largou a rotina no meio do caminho. 🥂💗",
+  "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #FimDeAno",
+  "obs": "Post em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a miniatura no feed fica igual.",
+  "feed": "m/2212_E5_01.jpg?v=r2"
  },
  {
   "id": "2712_R7",
@@ -740,6 +758,7 @@
   "mes": "dez",
   "data": "2026-12-27",
   "dia": "domingo, 27/12",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "3 metas realistas para o verão 2027",
   "pilar": "Rotina",
@@ -748,13 +767,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2712_R7_01.jpg"
+    "src": "m/2712_R7_01.jpg?v=r2"
    }
   ],
   "copy": "Meta boa é meta que cabe na sua vida. ✍️ Três metas realistas pra começar 2027 no Projeto Verão.\n\nQual delas você vai adotar? Comenta 1, 2 ou 3.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Metas2027",
-  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais).",
-  "feed": "m/2712_R7_01.jpg",
+  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais).",
+  "feed": "m/2712_R7_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Se a sua meta de 2027 cabe numa frase de academia, ela vai durar até fevereiro.”",
    "texto": "Letícia em plano médio, falando para a câmera e contando nos dedos. Texto na tela com cada meta. Tom de conversa, sem culpa.",
@@ -767,7 +786,7 @@
    "tp_label": "TELEPROMPTER · LETÍCIA",
    "tp": "Se a sua meta de 2027 cabe numa frase de academia, ela vai durar até fevereiro. Então eu vou te dar três metas que cabem na vida real. Um: um copo de água assim que você acordar. Dois: caminhar vinte minutos, três vezes por semana. Três: um horário fixo pra sua manhã, com a sua Black White, como está no rótulo. Pequeno, possível e todo dia. É assim que o projeto verão funciona.",
    "como": "Diária 1. Plano médio, fundo claro, roupa neutra (sem referência de Natal). 1 take por meta.",
-   "captacao": "Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais)"
+   "captacao": "Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais)"
   }
  },
  {
@@ -776,6 +795,7 @@
   "mes": "dez",
   "data": "2026-12-28",
   "dia": "segunda, 28/12",
+  "ajustado": false,
   "tipo": "Carrossel",
   "titulo": "Meta grande → hábito pequeno",
   "pilar": "Rotina",
@@ -784,34 +804,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/2812_C7_motion.mp4",
-    "poster": "m/2812_C7_01.jpg"
+    "src": "m/2812_C7_motion.mp4?v=r2",
+    "poster": "m/2812_C7_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2812_C7_02.jpg"
+    "src": "m/2812_C7_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2812_C7_03.jpg"
+    "src": "m/2812_C7_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2812_C7_04.jpg"
+    "src": "m/2812_C7_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2812_C7_05.jpg"
+    "src": "m/2812_C7_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2812_C7_06.jpg"
+    "src": "m/2812_C7_06.jpg?v=r2"
    }
   ],
   "copy": "A meta pode ser grande. O passo é que precisa ser pequeno. 👣\n\nSalva e reescreve a sua meta de 2027 desse jeito.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Metas2027",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/2812_C7_01.jpg",
+  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. As letras das lâminas ficaram maiores, como você pediu nos outros carrosséis.",
+  "feed": "m/2812_C7_01.jpg?v=r2",
   "laminas": [
    {
     "t": "“Vou malhar todo dia”",
@@ -841,6 +861,7 @@
   "mes": "dez",
   "data": "2026-12-29",
   "dia": "terça, 29/12",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "2027: menos promessa, mais rotina",
   "pilar": "Conceito",
@@ -849,14 +870,14 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/2912_E7_motion.mp4",
-    "poster": "m/2912_E7_01.jpg"
+    "src": "m/2912_E7_motion.mp4?v=r2",
+    "poster": "m/2912_E7_01.jpg?v=r2"
    }
   ],
   "copy": "A virada que importa não é a da meia-noite, é a da sua rotina. 💗\n\nGaranta a sua Black White de janeiro pelo link da bio.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #2027",
   "obs": "Post em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a miniatura no feed fica igual.",
-  "feed": "m/2912_E7_01.jpg"
+  "feed": "m/2912_E7_01.jpg?v=r2"
  },
  {
   "id": "3012_R8",
@@ -864,6 +885,7 @@
   "mes": "dez",
   "data": "2026-12-30",
   "dia": "quarta, 30/12",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Retrospectiva 2026 Black White",
   "pilar": "Marca",
@@ -872,13 +894,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/3012_R8_01.jpg"
+    "src": "m/3012_R8_01.jpg?v=r2"
    }
   ],
   "copy": "2026 em alguns segundos e muita gratidão. 💗 Obrigada por fazer parte.\n\nEm janeiro, o Projeto Verão continua. Bora juntas?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Retrospectiva2026",
-  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais) · fala da Letícia + cortes do ano.",
-  "feed": "m/3012_R8_01.jpg",
+  "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais) · fala da Letícia + cortes do ano.",
+  "feed": "m/3012_R8_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“2026 em 30 segundos.”",
    "texto": "Cortes rápidos dos melhores momentos do ano (acervo e diária 1), com a Letícia agradecendo no fim e convidando para o Projeto Verão de janeiro.",
@@ -891,7 +913,7 @@
    "tp_label": "TELEPROMPTER · LETÍCIA",
    "tp": "2026 foi o ano em que a gente aprendeu que o simples funciona. Obrigada por cada pedido, cada mensagem e cada pote de tampa rosa na rotina de vocês. Em janeiro, o Projeto Verão continua: um hábito de cada vez. Te espero lá.",
    "como": "Diária 1 (fala final, 2 takes). A NEXA monta os cortes do ano.",
-   "captacao": "Diária 1 · qua 09/12 · entrega editada até 12/12 (R3) e 16/12 (demais) · fala da Letícia + cortes do ano"
+   "captacao": "Diária 1 · qua 09/12 · entrega editada até 14/12 (R3) e 17/12 (demais) · fala da Letícia + cortes do ano"
   }
  },
  {
@@ -900,6 +922,7 @@
   "mes": "dez",
   "data": "2026-12-31",
   "dia": "quinta, 31/12",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Checklist da virada (de rotina)",
   "pilar": "Conversão",
@@ -908,34 +931,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/3112_C8_motion.mp4",
-    "poster": "m/3112_C8_01.jpg"
+    "src": "m/3112_C8_motion.mp4?v=r2",
+    "poster": "m/3112_C8_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/3112_C8_02.jpg"
+    "src": "m/3112_C8_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/3112_C8_03.jpg"
+    "src": "m/3112_C8_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/3112_C8_04.jpg"
+    "src": "m/3112_C8_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/3112_C8_05.jpg"
+    "src": "m/3112_C8_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/3112_C8_06.jpg"
+    "src": "m/3112_C8_06.jpg?v=r2"
    }
   ],
   "copy": "Último dia do ano, primeiro passo do projeto. ✅\n\nSalva esse checklist e garanta a sua Black White pelo link da bio pra começar 2027 em dia.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Virada",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/3112_C8_01.jpg",
+  "obs": "Seu pedido: “Fundo neutro,letras coloridas e maiores 🩷” → Feito: Lâminas internas no fundo neutro, com letras coloridas e maiores. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/3112_C8_01.jpg?v=r2",
   "laminas": [
    {
     "t": "☐ Escolhi 1 hábito",
@@ -965,6 +988,7 @@
   "mes": "jan",
   "data": "2027-01-01",
   "dia": "sexta, 01/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Feliz 2027",
   "pilar": "Data sazonal",
@@ -973,14 +997,14 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/0101_E1_motion.mp4",
-    "poster": "m/0101_E1_01.jpg"
+    "src": "m/0101_E1_motion.mp4?v=r2",
+    "poster": "m/0101_E1_01.jpg?v=r2"
    }
   ],
   "copy": "Feliz 2027! ☀️ Que esse ano comece leve, com um copo d’água e um hábito de cada vez.\n\nO Projeto Verão continua, e a gente está junto com você.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Feliz2027",
   "obs": "Post em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a miniatura no feed fica igual.",
-  "feed": "m/0101_E1_01.jpg"
+  "feed": "m/0101_E1_01.jpg?v=r2"
  },
  {
   "id": "0301_R1",
@@ -988,6 +1012,7 @@
   "mes": "jan",
   "data": "2027-01-03",
   "dia": "domingo, 03/01",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Projeto Verão 2027: o plano",
   "pilar": "Manifesto",
@@ -996,13 +1021,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/0301_R1_01.jpg"
+    "src": "m/0301_R1_01.jpg?v=r2"
    }
   ],
   "copy": "O plano de janeiro tá pronto: 4 semanas, 4 hábitos. 💧👟🌙🥗\n\nSemana 1 é água. Comenta “TÔ DENTRO” e acompanha com a gente.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #UmHabitoDeCadaVez",
   "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 2 · sex 18/12 · entrega editada ter 29/12.",
-  "feed": "m/0301_R1_01.jpg",
+  "feed": "m/0301_R1_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Esse ano eu não vou te pedir pra mudar tudo.”",
    "texto": "Lançamento do plano de janeiro: Letícia fala para a câmera, intercalada com um plano de cada hábito (água, movimento, sono, prato colorido). Fecha com a frase da campanha na tela.",
@@ -1026,6 +1051,7 @@
   "mes": "jan",
   "data": "2027-01-04",
   "dia": "segunda, 04/01",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "O mapa das 4 semanas",
   "pilar": "Rotina",
@@ -1034,34 +1060,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/0401_C1_motion.mp4",
-    "poster": "m/0401_C1_01.jpg"
+    "src": "m/0401_C1_motion.mp4?v=r2",
+    "poster": "m/0401_C1_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0401_C1_02.jpg"
+    "src": "m/0401_C1_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0401_C1_03.jpg"
+    "src": "m/0401_C1_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0401_C1_04.jpg"
+    "src": "m/0401_C1_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0401_C1_05.jpg"
+    "src": "m/0401_C1_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0401_C1_06.jpg"
+    "src": "m/0401_C1_06.jpg?v=r2"
    }
   ],
   "copy": "Salva esse mapa e marca no calendário. 🗓️ Um hábito por semana, sem pressa e sem perfeição.\n\nVocê começa com a gente hoje?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #UmHabitoDeCadaVez",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/0401_C1_01.jpg",
+  "obs": "Seu pedido: “Ameeei! Só aumenta as letras!” → Feito: Letras maiores em todas as lâminas internas. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/0401_C1_01.jpg?v=r2",
   "laminas": [
    {
     "t": "Semana 1 · 04 a 08/01",
@@ -1091,6 +1117,7 @@
   "mes": "jan",
   "data": "2027-01-05",
   "dia": "terça, 05/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Semana 1: água",
   "pilar": "Hábito da semana",
@@ -1099,14 +1126,14 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/0501_E2_motion.mp4",
-    "poster": "m/0501_E2_01.jpg"
+    "src": "m/0501_E2_motion.mp4?v=r2",
+    "poster": "m/0501_E2_01.jpg?v=r2"
    }
   ],
   "copy": "Semana 1 do Projeto Verão: água. 💧\n\nO desafio é simples: um copo assim que acordar e a garrafinha sempre por perto. Bora?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Hidratacao",
   "obs": "Post em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a miniatura no feed fica igual.",
-  "feed": "m/0501_E2_01.jpg"
+  "feed": "m/0501_E2_01.jpg?v=r2"
  },
  {
   "id": "0601_R2",
@@ -1114,6 +1141,7 @@
   "mes": "jan",
   "data": "2027-01-06",
   "dia": "quarta, 06/01",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Desafio da garrafinha",
   "pilar": "Hábito da semana",
@@ -1122,13 +1150,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/0601_R2_01.jpg"
+    "src": "m/0601_R2_01.jpg?v=r2"
    }
   ],
   "copy": "Semana 1, desafio 1: a garrafinha. 💧 Três truques que funcionam de verdade no calor.\n\nManda pra quem vive esquecendo de beber água.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Hidratacao",
   "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 2 · sex 18/12 · entrega editada ter 29/12.",
-  "feed": "m/0601_R2_01.jpg",
+  "feed": "m/0601_R2_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Calor de janeiro e você esquecendo de beber água? Bora resolver.”",
    "texto": "Letícia em área externa clara com a garrafinha marcada por horário. Três truques rápidos de hidratação, cada um com texto na tela.",
@@ -1150,42 +1178,42 @@
   "mes": "jan",
   "data": "2027-01-07",
   "dia": "quinta, 07/01",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Começando agora? Guia de uso 2027",
   "pilar": "Educação de produto",
   "fixado": false,
-  "motion": true,
+  "motion": false,
   "midia": [
    {
-    "t": "v",
-    "src": "m/0701_C2_motion.mp4",
-    "poster": "m/0701_C2_01.jpg"
+    "t": "i",
+    "src": "m/0701_C2_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0701_C2_02.jpg"
+    "src": "m/0701_C2_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0701_C2_03.jpg"
+    "src": "m/0701_C2_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0701_C2_04.jpg"
+    "src": "m/0701_C2_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0701_C2_05.jpg"
+    "src": "m/0701_C2_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/0701_C2_06.jpg"
+    "src": "m/0701_C2_06.jpg?v=r2"
    }
   ],
   "copy": "Chegou agora no Projeto Verão? Bem-vinda! 💗 Esse é o guia rápido pra começar do jeito certo.\n\nSalva e manda pra quem vai começar com você.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #GuiaDeUso",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. Tem um dado entre [colchetes] para a Black White confirmar antes de postar.",
-  "feed": "m/0701_C2_01.jpg",
+  "obs": "Feito: A capa virou estática (sem motion), com a foto nova. 6 lâminas 4:5. Deslize para ver todas. Tem um dado entre [colchetes] para a Black White confirmar antes de postar.",
+  "feed": "m/0701_C2_01.jpg?v=r2",
   "laminas": [
    {
     "t": "O que é",
@@ -1215,6 +1243,7 @@
   "mes": "jan",
   "data": "2027-01-08",
   "dia": "sexta, 08/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Meta realista > meta perfeita",
   "pilar": "Conceito",
@@ -1223,13 +1252,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/0801_E3_01.jpg"
+    "src": "m/0801_E3_01.jpg?v=r2"
    }
   ],
   "copy": "Perfeição cansa. Rotina possível transforma. ✨\n\nCompartilha com quem precisa ler isso hoje.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Metas2027",
   "obs": "Post estático 4:5.",
-  "feed": "m/0801_E3_01.jpg"
+  "feed": "m/0801_E3_01.jpg?v=r2"
  },
  {
   "id": "1001_R3",
@@ -1237,6 +1266,7 @@
   "mes": "jan",
   "data": "2027-01-10",
   "dia": "domingo, 10/01",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Movimento que cabe no seu dia",
   "pilar": "Hábito da semana",
@@ -1245,13 +1275,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1001_R3_01.jpg"
+    "src": "m/1001_R3_01.jpg?v=r2"
    }
   ],
   "copy": "Semana 2 do Projeto Verão: movimento. 👟 Não precisa de academia nem de uma hora livre. Precisa caber no seu dia.\n\nSalva e escolhe o seu.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Movimento",
   "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 2 · sex 18/12 · entrega editada ter 29/12.",
-  "feed": "m/1001_R3_01.jpg",
+  "feed": "m/1001_R3_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Você não precisa de academia pra começar a se mexer.”",
    "texto": "Semana 2. Letícia mostra 3 jeitos de se mexer no dia a dia: escada, caminhada depois do almoço, alongamento antes de dormir. Um plano para cada, texto na tela.",
@@ -1273,6 +1303,7 @@
   "mes": "jan",
   "data": "2027-01-11",
   "dia": "segunda, 11/01",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "5 jeitos de se mexer sem academia",
   "pilar": "Hábito da semana",
@@ -1281,34 +1312,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/1101_C3_motion.mp4",
-    "poster": "m/1101_C3_01.jpg"
+    "src": "m/1101_C3_motion.mp4?v=r2",
+    "poster": "m/1101_C3_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1101_C3_02.jpg"
+    "src": "m/1101_C3_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1101_C3_03.jpg"
+    "src": "m/1101_C3_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1101_C3_04.jpg"
+    "src": "m/1101_C3_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1101_C3_05.jpg"
+    "src": "m/1101_C3_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1101_C3_06.jpg"
+    "src": "m/1101_C3_06.jpg?v=r2"
    }
   ],
   "copy": "Movimento é tudo aquilo que tira você do lugar. 💃 Escolhe um desses e faz a semana inteira.\n\nQual vai ser o seu?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Movimento",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/1101_C3_01.jpg",
+  "obs": "Seu pedido: “Amei! Só aumenta as letras para preencher a página 🩷” → Feito: Letras maiores em todas as lâminas internas. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/1101_C3_01.jpg?v=r2",
   "laminas": [
    {
     "t": "Escada",
@@ -1338,6 +1369,7 @@
   "mes": "jan",
   "data": "2027-01-12",
   "dia": "terça, 12/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Semana 2: movimento",
   "pilar": "Hábito da semana",
@@ -1346,13 +1378,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1201_E4_01.jpg"
+    "src": "m/1201_E4_01.jpg?v=r2"
    }
   ],
   "copy": "Semana 2: movimento. 👟 Vinte minutos que caibam no seu dia, do seu jeito.\n\nComenta “FEITO” quando cumprir o de hoje.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Movimento",
   "obs": "Post estático 4:5.",
-  "feed": "m/1201_E4_01.jpg"
+  "feed": "m/1201_E4_01.jpg?v=r2"
  },
  {
   "id": "1301_R4",
@@ -1360,6 +1392,7 @@
   "mes": "jan",
   "data": "2027-01-13",
   "dia": "quarta, 13/01",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "3 erros de quem desiste em janeiro",
   "pilar": "Rotina",
@@ -1368,13 +1401,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1301_R4_01.jpg"
+    "src": "m/1301_R4_01.jpg?v=r2"
    }
   ],
   "copy": "Desistir quase nunca é falta de força de vontade. É meta grande demais, tudo ao mesmo tempo e sem horário. 🙌\n\nDá pra ajustar hoje. Salva pra não cair nesses erros.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Metas2027",
   "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 2 · sex 18/12 · entrega editada ter 29/12.",
-  "feed": "m/1301_R4_01.jpg",
+  "feed": "m/1301_R4_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Se você já desistiu da sua meta, provavelmente foi por um desses três motivos.”",
    "texto": "Letícia em plano médio, contando nos dedos; texto na tela com cada erro. Tom de conversa, sem culpa.",
@@ -1396,6 +1429,7 @@
   "mes": "jan",
   "data": "2027-01-14",
   "dia": "quinta, 14/01",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Você perguntou, a gente respondeu",
   "pilar": "Educação de produto",
@@ -1404,34 +1438,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/1401_C4_motion.mp4",
-    "poster": "m/1401_C4_01.jpg"
+    "src": "m/1401_C4_motion.mp4?v=r2",
+    "poster": "m/1401_C4_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1401_C4_02.jpg"
+    "src": "m/1401_C4_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1401_C4_03.jpg"
+    "src": "m/1401_C4_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1401_C4_04.jpg"
+    "src": "m/1401_C4_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1401_C4_05.jpg"
+    "src": "m/1401_C4_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1401_C4_06.jpg"
+    "src": "m/1401_C4_06.jpg?v=r2"
    }
   ],
   "copy": "As dúvidas que mais chegam no nosso direct, respondidas aqui. 💬\n\nFicou alguma? Manda pra gente.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Duvidas",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. Tem um dado entre [colchetes] para a Black White confirmar antes de postar.",
-  "feed": "m/1401_C4_01.jpg",
+  "obs": "Seu pedido: “Amei! Mas fundo neutro é letras coloridas e maiores 🩷” → Feito: Lâminas internas no fundo neutro, com letras coloridas e maiores. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. Tem um dado entre [colchetes] para a Black White confirmar antes de postar.",
+  "feed": "m/1401_C4_01.jpg?v=r2",
   "laminas": [
    {
     "t": "Melhor horário?",
@@ -1461,6 +1495,7 @@
   "mes": "jan",
   "data": "2027-01-15",
   "dia": "sexta, 15/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "O seu ritmo é o certo",
   "pilar": "Conceito",
@@ -1469,13 +1504,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1501_E5_01.jpg"
+    "src": "m/1501_E5_01.jpg?v=r2"
    }
   ],
   "copy": "Não é corrida, é caminhada. E o seu ritmo é o certo pra você. 🌅\n\nSegue firme na semana 2.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Movimento",
   "obs": "Post estático 4:5.",
-  "feed": "m/1501_E5_01.jpg"
+  "feed": "m/1501_E5_01.jpg?v=r2"
  },
  {
   "id": "1701_R5",
@@ -1483,6 +1518,7 @@
   "mes": "jan",
   "data": "2027-01-17",
   "dia": "domingo, 17/01",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Novelinha ep. 2 · A Bia e o celular",
   "pilar": "Novelinhas & testes",
@@ -1491,13 +1527,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1701_R5_01.jpg"
+    "src": "m/1701_R5_01.jpg?v=r2"
    }
   ],
   "copy": "Semana 3: sono. 🌙 A Bia descobriu que a manhã começa na noite anterior. Episódio 2 da novelinha. História encenada.\n\nComenta se você também é a Bia.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Novelinha #Sono",
   "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 2 · sex 18/12 · entrega editada ter 29/12 · Letícia + a mesma convidada do ep. 1.",
-  "feed": "m/1701_R5_01.jpg",
+  "feed": "m/1701_R5_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Só mais um vídeo e eu durmo.”",
    "texto": "Semana 3 (sono). A Bia rola o celular de madrugada e acorda atrasada, sem rotina. Na noite seguinte, deixa o celular longe da cama e acorda no horário. Aviso na tela: história encenada.",
@@ -1519,6 +1555,7 @@
   "mes": "jan",
   "data": "2027-01-18",
   "dia": "segunda, 18/01",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Checklist da noite",
   "pilar": "Hábito da semana",
@@ -1527,34 +1564,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/1801_C5_motion.mp4",
-    "poster": "m/1801_C5_01.jpg"
+    "src": "m/1801_C5_motion.mp4?v=r2",
+    "poster": "m/1801_C5_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1801_C5_02.jpg"
+    "src": "m/1801_C5_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1801_C5_03.jpg"
+    "src": "m/1801_C5_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1801_C5_04.jpg"
+    "src": "m/1801_C5_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1801_C5_05.jpg"
+    "src": "m/1801_C5_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/1801_C5_06.jpg"
+    "src": "m/1801_C5_06.jpg?v=r2"
    }
   ],
   "copy": "A sua manhã começa aqui. 🌙 Cinco passos simples pra semana do sono.\n\nSalva e testa hoje à noite.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Sono",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/1801_C5_01.jpg",
+  "obs": "Seu pedido: “Só aumenta as letras para preencher mais a página 🩷” → Feito: Letras maiores em todas as lâminas internas. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/1801_C5_01.jpg?v=r2",
   "laminas": [
    {
     "t": "Celular longe da cama",
@@ -1584,6 +1621,7 @@
   "mes": "jan",
   "data": "2027-01-19",
   "dia": "terça, 19/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Semana 3: sono",
   "pilar": "Hábito da semana",
@@ -1592,13 +1630,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/1901_E6_01.jpg"
+    "src": "m/1901_E6_01.jpg?v=r2"
    }
   ],
   "copy": "Semana 3: sono. 🌙 A manhã leve começa na noite anterior.\n\nHoje o desafio é deixar o celular longe da cama. Topa?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Sono",
   "obs": "Post estático 4:5.",
-  "feed": "m/1901_E6_01.jpg"
+  "feed": "m/1901_E6_01.jpg?v=r2"
  },
  {
   "id": "2001_R6",
@@ -1606,6 +1644,7 @@
   "mes": "jan",
   "data": "2027-01-20",
   "dia": "quarta, 20/01",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Noite boa, manhã leve",
   "pilar": "Hábito da semana",
@@ -1614,13 +1653,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2001_R6_01.jpg"
+    "src": "m/2001_R6_01.jpg?v=r2"
    }
   ],
   "copy": "Três atitudes simples à noite que deixam a manhã muito mais fácil. 🌙\n\nQual você vai testar hoje?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Sono",
   "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 2 · sex 18/12 · entrega editada ter 29/12.",
-  "feed": "m/2001_R6_01.jpg",
+  "feed": "m/2001_R6_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“A sua manhã começa na noite anterior.”",
    "texto": "Letícia mostra a rotina da noite: celular longe, garrafinha cheia e pote separado para a manhã. Planos calmos, luz quente.",
@@ -1642,6 +1681,7 @@
   "mes": "jan",
   "data": "2027-01-21",
   "dia": "quinta, 21/01",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Como comprar a Black White original",
   "pilar": "Compra segura",
@@ -1650,37 +1690,37 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/2101_C6_motion.mp4",
-    "poster": "m/2101_C6_01.jpg"
+    "src": "m/2101_C6_motion.mp4?v=r2",
+    "poster": "m/2101_C6_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2101_C6_02.jpg"
+    "src": "m/2101_C6_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2101_C6_03.jpg"
+    "src": "m/2101_C6_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2101_C6_04.jpg"
+    "src": "m/2101_C6_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2101_C6_05.jpg"
+    "src": "m/2101_C6_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2101_C6_06.jpg"
+    "src": "m/2101_C6_06.jpg?v=r2"
    }
   ],
   "copy": "Sua rotina merece o produto de verdade. 💗 Veja como reconhecer e onde comprar a Black White original.\n\nSalva e compartilha.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Original",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. Tem um dado entre [colchetes] para a Black White confirmar antes de postar.",
-  "feed": "m/2101_C6_01.jpg",
+  "obs": "Seu pedido: “Amei,só fundo e letras maiores 🩷” → Feito: Lâminas internas no fundo neutro e letras maiores. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. Tem um dado entre [colchetes] para a Black White confirmar antes de postar.",
+  "feed": "m/2101_C6_01.jpg?v=r2",
   "laminas": [
    {
-    "t": "Branca e tampa rosa",
+    "t": "A tampa rosa",
     "x": "A embalagem que você reconhece de longe."
    },
    {
@@ -1707,6 +1747,7 @@
   "mes": "jan",
   "data": "2027-01-22",
   "dia": "sexta, 22/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Não recomece. Continue.",
   "pilar": "Conceito",
@@ -1715,13 +1756,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2201_E7_01.jpg"
+    "src": "m/2201_E7_01.jpg?v=r2"
    }
   ],
   "copy": "Escorregou um dia? Tudo bem. Não precisa recomeçar do zero, só continuar de onde parou. ✨",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Constancia",
   "obs": "Post estático 4:5.",
-  "feed": "m/2201_E7_01.jpg"
+  "feed": "m/2201_E7_01.jpg?v=r2"
  },
  {
   "id": "2401_R7",
@@ -1729,6 +1770,7 @@
   "mes": "jan",
   "data": "2027-01-24",
   "dia": "domingo, 24/01",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Prato de verão, sem radicalismo",
   "pilar": "Hábito da semana",
@@ -1737,13 +1779,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2401_R7_01.jpg"
+    "src": "m/2401_R7_01.jpg?v=r2"
    }
   ],
   "copy": "Semana 4: alimentação. 🥗 Prato colorido, sem radicalismo e sem culpa.\n\nPlano individual? Procure um nutricionista. Salva pro próximo almoço.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Alimentacao",
   "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 2 · sex 18/12 · entrega editada ter 29/12.",
-  "feed": "m/2401_R7_01.jpg",
+  "feed": "m/2401_R7_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Esse é o prato que eu monto quando quero comer bem sem complicar.”",
    "texto": "Semana 4 (alimentação). Letícia monta um prato colorido e explica a lógica simples: metade vegetais, um quarto proteína, um quarto carboidrato. Sem demonizar comida. Fecha com: plano individual? procure um nutricionista.",
@@ -1765,6 +1807,7 @@
   "mes": "jan",
   "data": "2027-01-25",
   "dia": "segunda, 25/01",
+  "ajustado": false,
   "tipo": "Carrossel",
   "titulo": "Prato equilibrado, passo a passo",
   "pilar": "Hábito da semana",
@@ -1773,34 +1816,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/2501_C7_motion.mp4",
-    "poster": "m/2501_C7_01.jpg"
+    "src": "m/2501_C7_motion.mp4?v=r2",
+    "poster": "m/2501_C7_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2501_C7_02.jpg"
+    "src": "m/2501_C7_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2501_C7_03.jpg"
+    "src": "m/2501_C7_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2501_C7_04.jpg"
+    "src": "m/2501_C7_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2501_C7_05.jpg"
+    "src": "m/2501_C7_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2501_C7_06.jpg"
+    "src": "m/2501_C7_06.jpg?v=r2"
    }
   ],
   "copy": "Sem dieta maluca: só um jeito simples de montar o prato. 🍽️\n\nSalva e testa no próximo almoço.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Alimentacao",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/2501_C7_01.jpg",
+  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas. As letras das lâminas ficaram maiores, como você pediu nos outros carrosséis.",
+  "feed": "m/2501_C7_01.jpg?v=r2",
   "laminas": [
    {
     "t": "Metade do prato",
@@ -1830,6 +1873,7 @@
   "mes": "jan",
   "data": "2027-01-26",
   "dia": "terça, 26/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Semana 4: alimentação",
   "pilar": "Hábito da semana",
@@ -1838,13 +1882,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2601_E8_01.jpg"
+    "src": "m/2601_E8_01.jpg?v=r2"
    }
   ],
   "copy": "Semana 4: alimentação. 🍉 Comer bem é colorido, gostoso e sem radicalismo.\n\nQual fruta não falta no seu verão?",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Alimentacao",
   "obs": "Post estático 4:5.",
-  "feed": "m/2601_E8_01.jpg"
+  "feed": "m/2601_E8_01.jpg?v=r2"
  },
  {
   "id": "2701_E9",
@@ -1852,6 +1896,7 @@
   "mes": "jan",
   "data": "2027-01-27",
   "dia": "quarta, 27/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Cada pedido, com cuidado",
   "pilar": "História & bastidores",
@@ -1860,13 +1905,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2701_E9_01.jpg"
+    "src": "m/2701_E9_01.jpg?v=r2"
    }
   ],
   "copy": "Do nosso estoque pra sua rotina: cada pedido é conferido e embalado com cuidado, como há quase 16 anos. 💗\n\nO seu pode ser o próximo. Link na bio.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Bastidores",
   "obs": "Post estático 4:5.",
-  "feed": "m/2701_E9_01.jpg"
+  "feed": "m/2701_E9_01.jpg?v=r2"
  },
  {
   "id": "2801_C8",
@@ -1874,6 +1919,7 @@
   "mes": "jan",
   "data": "2027-01-28",
   "dia": "quinta, 28/01",
+  "ajustado": true,
   "tipo": "Carrossel",
   "titulo": "Como foi o seu janeiro?",
   "pilar": "Conversão",
@@ -1882,34 +1928,34 @@
   "midia": [
    {
     "t": "v",
-    "src": "m/2801_C8_motion.mp4",
-    "poster": "m/2801_C8_01.jpg"
+    "src": "m/2801_C8_motion.mp4?v=r2",
+    "poster": "m/2801_C8_01.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2801_C8_02.jpg"
+    "src": "m/2801_C8_02.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2801_C8_03.jpg"
+    "src": "m/2801_C8_03.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2801_C8_04.jpg"
+    "src": "m/2801_C8_04.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2801_C8_05.jpg"
+    "src": "m/2801_C8_05.jpg?v=r2"
    },
    {
     "t": "i",
-    "src": "m/2801_C8_06.jpg"
+    "src": "m/2801_C8_06.jpg?v=r2"
    }
   ],
   "copy": "Quatro semanas, quatro hábitos. 🗓️ Como foi o seu janeiro? Conta pra gente nos comentários.\n\nE fevereiro? Continua. Garanta a sua Black White pelo link da bio.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #UmHabitoDeCadaVez",
-  "obs": "6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
-  "feed": "m/2801_C8_01.jpg",
+  "obs": "Seu pedido: “Excesso de rosa! Fica até cansativo” → Feito: Menos rosa: lâminas internas no fundo neutro, com letras maiores. 6 lâminas 4:5. A 1ª lâmina é em motion (vídeo de 5 s, sem som, sem zoom): o 1º quadro é a própria arte, então a capa no feed fica igual. Deslize para ver todas.",
+  "feed": "m/2801_C8_01.jpg?v=r2",
   "laminas": [
    {
     "t": "Água",
@@ -1939,6 +1985,7 @@
   "mes": "jan",
   "data": "2027-01-29",
   "dia": "sexta, 29/01",
+  "ajustado": false,
   "tipo": "Estático",
   "titulo": "Fevereiro começa agora",
   "pilar": "Conversão",
@@ -1947,13 +1994,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/2901_E10_01.jpg"
+    "src": "m/2901_E10_01.jpg?v=r2"
    }
   ],
   "copy": "Fevereiro não é pra parar, é pra continuar o que você começou. 💗\n\nGaranta a sua Black White pelo link da bio.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #Fevereiro",
   "obs": "Post estático 4:5.",
-  "feed": "m/2901_E10_01.jpg"
+  "feed": "m/2901_E10_01.jpg?v=r2"
  },
  {
   "id": "3101_R8",
@@ -1961,6 +2008,7 @@
   "mes": "jan",
   "data": "2027-01-31",
   "dia": "domingo, 31/01",
+  "ajustado": false,
   "tipo": "Reels",
   "titulo": "Fechamos janeiro. E fevereiro?",
   "pilar": "Conversão",
@@ -1969,13 +2017,13 @@
   "midia": [
    {
     "t": "i",
-    "src": "m/3101_R8_01.jpg"
+    "src": "m/3101_R8_01.jpg?v=r2"
    }
   ],
   "copy": "Água, movimento, sono e alimentação: quatro semanas, um hábito de cada vez. 💗\n\nFevereiro não é pra parar, é pra continuar. Garanta a sua pelo link da bio.",
   "hashtags": "#BlackWhite #ProjetoVerao #RotinaDeCuidado #UmHabitoDeCadaVez",
   "obs": "Esta é a capa do Reels. O vídeo editado entra aqui para a aprovação final depois da captação. Captação: Diária 2 · sex 18/12 · entrega editada ter 29/12 · fala da Letícia + cortes do mês na edição.",
-  "feed": "m/3101_R8_01.jpg",
+  "feed": "m/3101_R8_01.jpg?v=r2",
   "roteiro": {
    "gancho": "“Janeiro acabou. E a sua rotina, continua?”",
    "texto": "Letícia recapitula as 4 semanas com cortes rápidos dos vídeos do mês e convida a manter a rotina em fevereiro. Fecha com o pote e o link de compra.",

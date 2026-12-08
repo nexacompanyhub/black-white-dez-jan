@@ -83,6 +83,7 @@ main .wrap{padding-block:26px 80px;display:grid;gap:34px}
 .tag.Reels{background:var(--p)}
 .tag.mo{background:var(--p-claro);color:var(--p-esc)}
 .tag.fx{background:#fff;color:var(--ink);border:1px solid var(--ink)}
+.tag.aj{background:#1f8a4c;color:#fff}
 .post h3{font:400 32px/1 var(--disp);text-transform:uppercase;margin:0;color:var(--ink);text-wrap:balance}
 .sub{font:italic 400 17px var(--serif);color:var(--p-esc);margin:-4px 0 0}
 .copy{white-space:pre-wrap;margin:0;color:var(--texto)}
@@ -117,12 +118,13 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
   <img class="logo" src="m/logo.png" alt="Black White">
   <div class="eyebrow">Instagram Black White · aprovação de conteúdo · NEXA</div>
   <h1>Projeto Verão, <em>post a post</em></h1>
-  <p class="intro">Aqui está tudo o que vai ao ar de <b>06/12 a 31/01</b>: <b>49 posts</b>, sendo 16 Reels, 16 carrosséis e 17 posts estáticos, com <b>21 artes em motion</b>. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. Fica salvo aqui no link e a NEXA vê na hora.</p>
+  <p class="intro"><b>Rodada 2:</b> fizemos os ajustes que você pediu. Os posts ajustados voltaram para aprovação e mostram o seu pedido e o que foi feito. Dezembro agora começa em <b>09/12</b>, com um post por dia. Ao todo são <b>49 posts de 09/12 a 31/01</b>: 16 Reels, 16 carrosséis e 17 estáticos, com <b>20 artes em motion</b>. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. Fica salvo aqui no link e a NEXA vê na hora.</p>
   <label class="nome">Seu nome <input id="nomeCliente" type="text" autocomplete="name" placeholder="Para sabermos quem aprovou"></label>
   <div class="semana" aria-label="A semana do perfil">
-    <div class="sd"><span class="sd-d">domingo · quarta</span><b>Reels</b><span>8 por mês: rotina, bastidores, novelinha da Bia e o Projeto Verão na prática.</span></div>
-    <div class="sd"><span class="sd-d">segunda · quinta</span><b>Carrossel</b><span>Conteúdo para salvar. A 1ª lâmina de todos é em motion.</span></div>
-    <div class="sd"><span class="sd-d">terça · sexta</span><b>Estático</b><span>Frases e datas da campanha, alguns em motion.</span></div>
+    <div class="sd"><span class="sd-d">dezembro · todo dia</span><b>1 post por dia</b><span>De 09 a 31/12, revezando Reels, carrossel e estático, com Natal e Réveillon nas datas.</span></div>
+    <div class="sd"><span class="sd-d">janeiro · dom e qua</span><b>Reels</b><span>Rotina, bastidores, novelinha da Bia e o Projeto Verão na prática.</span></div>
+    <div class="sd"><span class="sd-d">janeiro · seg e qui</span><b>Carrossel</b><span>Conteúdo para salvar. A 1ª lâmina da maioria é em motion.</span></div>
+    <div class="sd"><span class="sd-d">janeiro · ter e sex</span><b>Estático</b><span>Frases e datas da campanha, alguns em motion.</span></div>
     <div class="sd cap"><span class="sd-d">qua 09/12 · sex 18/12</span><b>Captações</b><span>Aprovando os roteiros dos Reels antes, as diárias rendem e ninguém é pego de surpresa.</span></div>
   </div>
 </div></header>
@@ -254,6 +256,7 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
     const info = el("div", "info");
     const meta = el("div", "meta");
     meta.appendChild(el("span", "tag " + p.tipo, p.tipo));
+    if (p.ajustado) meta.appendChild(el("span", "tag aj", "Ajustado"));
     if (p.motion) meta.appendChild(el("span", "tag mo", "Motion"));
     if (p.fixado) meta.appendChild(el("span", "tag fx", "Fixar no perfil"));
     meta.appendChild(el("span", "", p.mes.toUpperCase() + " · " + p.cod));
