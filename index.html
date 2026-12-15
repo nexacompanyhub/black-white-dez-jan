@@ -108,6 +108,12 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
 .rodape .wrap{padding-block:30px;display:grid;gap:12px}
 .rodape h2{font:400 32px/1 var(--disp);text-transform:uppercase;color:#fff;margin:0}
 #txtResp{background:#2a2427;color:#f4eaee;border-color:#4a3d43;min-height:130px}
+.btn-reels{justify-self:start;display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--ink);text-decoration:none;border-radius:999px;padding:11px 20px 11px 14px;font:700 15px var(--sans);box-shadow:0 6px 20px rgba(120,20,60,.25)}
+.btn-reels span{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--p);color:#fff;font-size:12px}
+.btn-reels b{font:400 22px/1 var(--disp);text-transform:uppercase;letter-spacing:.01em}
+.btn-reels:hover{background:var(--p-claro)}
+.btn-reels:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.chip.ir{text-decoration:none;background:var(--ink);color:#fff;border-color:var(--ink)}
 .toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;z-index:20}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 </style>
@@ -119,6 +125,7 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
   <div class="eyebrow">Instagram Black White · aprovação de conteúdo · NEXA</div>
   <h1>Projeto Verão, <em>post a post</em></h1>
   <p class="intro"><b>Rodada 2:</b> fizemos os ajustes que você pediu. Os posts ajustados voltaram para aprovação e mostram o seu pedido e o que foi feito. Dezembro agora começa em <b>09/12</b>, com um post por dia. Ao todo são <b>49 posts de 09/12 a 31/01</b>: 16 Reels, 16 carrosséis e 17 estáticos, com <b>20 artes em motion</b>. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. Fica salvo aqui no link e a NEXA vê na hora.</p>
+  <a class="btn-reels" href="reels.html"><span>▶</span><b>Reels</b> os vídeos editados para aprovar</a>
   <label class="nome">Seu nome <input id="nomeCliente" type="text" autocomplete="name" placeholder="Para sabermos quem aprovou"></label>
   <div class="semana" aria-label="A semana do perfil">
     <div class="sd"><span class="sd-d">dezembro · todo dia</span><b>1 post por dia</b><span>De 09 a 31/12, revezando Reels, carrossel e estático, com Natal e Réveillon nas datas.</span></div>
@@ -137,6 +144,7 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
     <button class="chip" data-f="Carrossel" aria-pressed="false">Carrosséis</button>
     <button class="chip" data-f="Estático" aria-pressed="false">Estáticos</button>
     <button class="chip" data-f="pend" aria-pressed="false">Pendentes</button>
+    <a class="chip ir" href="reels.html">▶ Reels editados</a>
   </div>
 </div></div>
 
@@ -343,8 +351,8 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
     if (pend.length) linhas.push("", "SEM RESPOSTA (" + pend.length + "): " + pend.join(", "));
     $("#txtResp").value = linhas.join("\n");
   }
-  document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
-    filtro = b.dataset.f; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
+  document.querySelectorAll("button.chip").forEach(b => b.addEventListener("click", () => {
+    filtro = b.dataset.f; document.querySelectorAll("button.chip").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
   }));
   $("#btnCopiarResp").addEventListener("click", () => copiar($("#txtResp").value, $("#txtResp")));
   const inNome = $("#nomeCliente");
@@ -360,7 +368,7 @@ textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:
       const im = document.createElement("img"); im.src = p.feed; im.loading = "lazy"; im.alt = ""; a.appendChild(im);
       if (p.tipo !== "Estático" || p.motion) a.appendChild(el("i", "", p.tipo === "Reels" ? "REELS" : p.tipo === "Carrossel" ? "CARROSSEL" : "MOTION"));
       a.appendChild(el("small", "", p.data.slice(8) + "/" + p.data.slice(5, 7)));
-      a.addEventListener("click", () => { if (filtro !== "todos") { filtro = "todos"; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === "todos")); render(); } });
+      a.addEventListener("click", () => { if (filtro !== "todos") { filtro = "todos"; document.querySelectorAll("button.chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === "todos")); render(); } });
       g.appendChild(a);
     });
   }
